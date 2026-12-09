@@ -21,3 +21,9 @@ Aucune installation, aucun compte. Tout le traitement se fait sur l'appareil : l
 ## Technique
 
 Un seul fichier `index.html`, sans serveur. La génération du PDF utilise [pdf-lib](https://pdf-lib.js.org/), chargée depuis cdnjs. Le fichier fonctionne aussi téléchargé et ouvert localement, tant que le navigateur a accès à internet pour charger pdf-lib et les polices.
+
+## Crédits
+
+- **Génération du PDF** : [pdf-lib](https://pdf-lib.js.org/), d'Andrew Dillon et ses contributeurs, sous licence MIT.
+- **Polices** : [Archivo](https://fonts.google.com/specimen/Archivo) et [Inter](https://fonts.google.com/specimen/Inter), chargées depuis Google Fonts, sous licence SIL Open Font License.
+- **Développement** : Thierry, avec l'aide de Claude (Anthropic).
